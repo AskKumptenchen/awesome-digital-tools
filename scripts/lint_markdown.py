@@ -45,7 +45,9 @@ def check(path: Path) -> list[str]:
             last_level = level
             if line.rstrip() != line:
                 problems.append(f"{i}: trailing whitespace in heading")
-        for href in re.findall(r"\]\((?!https?://|mailto:|#)([^)]+)\)", line):
+        # Inline code spans are documentation examples, not links to check.
+        scan = re.sub(r"`[^`]*`", "", line)
+        for href in re.findall(r"\]\((?!https?://|mailto:|#)([^)]+)\)", scan):
             target = href.split("#")[0]
             if not target or target.startswith("<"):
                 continue
