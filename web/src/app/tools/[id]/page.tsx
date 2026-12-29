@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { Readme } from '@/components/readme';
 import { Reveal } from '@/components/reveal';
 import { ToolRows } from '@/components/tool-row';
 import { Breadcrumbs, Callout, StatusPill, Tag } from '@/components/ui';
@@ -11,6 +12,7 @@ import {
   getTaxonomyNames,
   getTool,
   getTools,
+  getReadme,
 } from '@/lib/data';
 import { human, humanList, pricingFact, stripProtocol, tidyNotes, yn } from '@/lib/format';
 import { rowFromTool } from '@/lib/rows';
@@ -122,6 +124,7 @@ export default async function ToolPage({ params }: Params) {
   }
 
   const relatedRows = related.map((x) => rowFromTool(x, cats, { showCats: false }));
+  const readme = getReadme(t.id);
 
   const jsonLd = [
     {
@@ -308,6 +311,28 @@ export default async function ToolPage({ params }: Params) {
                 ))}
               </p>
             ) : null}
+          </section>
+        ) : null}
+
+        {readme?.markdown ? (
+          <section className="block">
+            <div className="bento-head">
+              <div>
+                <span className="bento-overline">From the repository</span>
+                <h2 className="bento-title">README</h2>
+              </div>
+              <a className="more" href={readme.url} target="_blank" rel="noopener noreferrer">
+                Open on GitHub <span className="more-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+            <div className="readme-box">
+              <Readme markdown={readme.markdown} repo={readme.repo} />
+            </div>
+            <p className="mt-3 text-sm text-muted">
+              Pulled automatically from the project&apos;s GitHub repository
+              {readme.fetchedAt ? ` (fetched ${readme.fetchedAt.slice(0, 10)})` : ''}. Images and raw HTML are not
+              loaded here — open it on GitHub for the full version.
+            </p>
           </section>
         ) : null}
 

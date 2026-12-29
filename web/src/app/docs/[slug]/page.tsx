@@ -29,7 +29,7 @@ export default async function DocPage({ params }: Params) {
   if (!doc || !markdown) notFound();
 
   const body = markdown.replace(/^#\s+.*\n/, '');
-  const html = mdToHtml(rewriteDocLinks(body));
+  const html = mdToHtml(rewriteDocLinks(body, slug));
 
   return (
     <>

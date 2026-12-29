@@ -22,7 +22,7 @@ are generated and git-ignored.
 | --- | --- |
 | `/` | home: hero, stats, recently added, categories, collections/comparisons |
 | `/tools` | client search + filters (q, category, pricing, flag) over `search-index.json`, URL-synced |
-| `/tools/[id]` | one listing: facts, limitations, capabilities, related rows, verification panel |
+| `/tools/[id]` | one listing: facts, listing record, limitations, capabilities, README (open-source repos), related rows, verification panel |
 | `/categories`, `/categories/[slug]` | taxonomy pages (same >=3-tools rule as `scripts/build_site.py`) |
 | `/collections`, `/collections/[slug]` | curated shortlists |
 | `/comparisons`, `/comparisons/[slug]` | side-by-side fact tables |
@@ -52,8 +52,18 @@ Old `.html` URLs (`tools/act.html`) are not emitted; the new canonical shape is 
 - `src/components/category-card.tsx`, `scroll-progress.tsx`, `embed-widget.tsx`.
 - `src/components/legal-article.tsx`, `legal-toc.tsx` — legal page shell, inline `**bold**`/`` `code` ``/`[link](href)`
   renderer, sticky desktop TOC with active-section scroll-spy and a mobile `<details>` disclosure.
+- `src/components/readme.tsx` — safe README renderer for open-source tool pages.
 - Bento building blocks live in `globals.css`: `.bento` (12-col), `.bento-cell` + `.span-3/4/5/7/8`,
   `.bento-cell--tint`, `.bento-cell--ink`, `.bento-head`, `.bento-overline`, `.bento-flat-list`.
+
+## READMEs on tool pages
+
+`scripts/sync-data.mjs` fetches `README.md` for every open-source listing with a GitHub repository
+(`raw.githubusercontent.com/<owner>/<repo>/HEAD/README.md`, cached in `src/data/readmes.json` for 7
+days; `ADT_SKIP_README=1` reuses the cache without network). `src/components/readme.tsx` renders
+it with `react-markdown` + `remark-gfm`: raw HTML is skipped, images are dropped (no third-party
+requests), GitHub alerts (`> [!TIP]`) become styled callouts, and relative links are rewritten to
+the project's GitHub repository so they never point at this site.
 
 ## Art direction (editorial / luxury)
 

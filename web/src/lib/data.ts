@@ -83,6 +83,23 @@ export function getComparisons(): Collection[] {
   return readJson<Comparison[]>('comparisons.json');
 }
 
+export interface ReadmeRecord {
+  repo: string;
+  fetchedAt: string;
+  url: string;
+  markdown: string | null;
+}
+
+let cachedReadmes: Record<string, ReadmeRecord> | null = null;
+
+export function getReadme(id: string): ReadmeRecord | null {
+  if (!cachedReadmes) {
+    const path = join(DATA_DIR, 'readmes.json');
+    cachedReadmes = existsSync(path) ? (JSON.parse(readFileSync(path, 'utf8')) as Record<string, ReadmeRecord>) : {};
+  }
+  return cachedReadmes[id] ?? null;
+}
+
 export function getSearchIndex(): SearchIndex {
   return readJson<SearchIndex>('search-index.json');
 }

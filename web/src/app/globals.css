@@ -2422,3 +2422,129 @@ li {
 .legal-toc-mobile a[data-active="true"] {
   color: var(--gold);
 }
+
+/* ------------------------------------------------------------------- README */
+.readme-box {
+  max-height: 36rem;
+  overflow: auto;
+  padding: clamp(1.1rem, 2vw, 1.75rem);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  overscroll-behavior: contain;
+}
+.readme {
+  color: var(--ink-2);
+  font-size: 0.9375rem;
+  line-height: 1.68;
+  max-width: 72ch;
+  margin-inline: auto;
+  padding-bottom: 1.5rem;
+}
+.readme > :first-child {
+  margin-top: 0;
+}
+.readme h2,
+.readme h3,
+.readme h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 1.6rem 0 0.6rem;
+  line-height: 1.15;
+}
+.readme h2 {
+  font-size: clamp(1.4rem, 1.2rem + 0.7vw, 1.8rem);
+}
+.readme h3 {
+  font-size: clamp(1.15rem, 1.05rem + 0.35vw, 1.35rem);
+}
+.readme h4 {
+  font-size: 1.0625rem;
+}
+.readme p {
+  margin: 0 0 0.9rem;
+}
+.readme ul,
+.readme ol {
+  margin: 0 0 0.9rem;
+  padding-left: 1.2rem;
+}
+.readme li {
+  margin-bottom: 0.3rem;
+}
+.readme li::marker {
+  color: var(--accent);
+}
+.readme a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.18em;
+}
+.readme a:hover {
+  color: var(--gold);
+}
+.readme code {
+  font-size: 0.84em;
+}
+.readme pre {
+  margin: 0 0 1rem;
+  max-width: 100%;
+}
+.readme blockquote {
+  border-left: 2px solid var(--accent);
+  margin: 0 0 1rem;
+  padding: 0.1rem 0 0.1rem 1rem;
+  color: var(--muted);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.05rem;
+}
+.readme blockquote:has(> p:first-child > strong:first-child) {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 0.9375rem;
+  color: var(--ink-2);
+  background: var(--surface-2);
+  border-left-color: var(--gold);
+  border-radius: 0 8px 8px 0;
+  padding: 0.75rem 1rem;
+}
+.readme blockquote:has(> p:first-child > strong:first-child) strong {
+  display: block;
+  margin-bottom: 0.15rem;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.readme table {
+  margin: 0 0 1rem;
+  font-size: 0.875rem;
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+}
+.readme thead th {
+  text-align: left;
+  border-bottom: 1px solid var(--border-strong);
+  padding: 0.5rem 0.65rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--ink-2);
+}
+.readme tbody td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.5rem 0.65rem;
+  color: var(--ink-2);
+}
+.readme hr {
+  margin: 1.6rem 0;
+}
+.readme input[type="checkbox"] {
+  margin-right: 0.35rem;
+  vertical-align: middle;
+}

@@ -2,6 +2,7 @@
 // Run automatically before `dev` and `build` (predev / prebuild).
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+
 import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -70,3 +71,85 @@ copy(join(website, 'catalog.json'), join(publicOut, 'catalog.json'));
 
 const catalog = JSON.parse(readFileSync(join(website, 'catalog.json'), 'utf8'));
 console.log(`[sync] ${catalog.count} tools, generated ${catalog.generated_at}`);
+
+// ---------------------------------------------------------------- READMEs
+// One README per open-source tool with a GitHub repository, fetched from
+// raw.githubusercontent.com (HEAD = default branch) and cached for a week.
+const README_TTL_DAYS = Number(process.env.ADT_README_TTL_DAYS || 7);
+const README_LIMIT = 40000;
+const readmesPath = join(dataOut, 'readmes.json');
+
+async function syncReadmes(catalog) {
+  let cache = {};
+  if (existsSync(readmesPath)) {
+    try {
+      cache = JSON.parse(readFileSync(readmesPath, 'utf8'));
+    } catch {
+      cache = {};
+    }
+  }
+  if (process.env.ADT_SKIP_README === '1') {
+    console.log(`[sync] README fetch skipped, cache has ${Object.keys(cache).length}`);
+    return;
+  }
+
+  const targets = catalog.tools.filter(
+    (t) => t.open_source === true && /^https:\/\/github\.com\/[^/]+\/[^/#?]+/.test(t.repository || ''),
+  );
+  const now = Date.now();
+  const stale = targets.filter((t) => {
+    const repo = t.repository.replace(/^https:\/\/github\.com\//, '').replace(/\/$/, '').replace(/\.git$/, '');
+    const hit = cache[t.id];
+    return !hit || hit.repo !== repo || now - Date.parse(hit.fetchedAt) > README_TTL_DAYS * 86400000;
+  });
+
+  if (stale.length === 0) {
+    console.log(`[sync] READMEs fresh (${targets.length})`);
+    return;
+  }
+
+  const names = ['README.md', 'readme.md', 'Readme.md', 'README.markdown'];
+  let cursor = 0;
+  let fetched = 0;
+  let missing = 0;
+
+  async function worker() {
+    while (cursor < stale.length) {
+      const t = stale[cursor++];
+      const repo = t.repository.replace(/^https:\/\/github\.com\//, '').replace(/\/$/, '').replace(/\.git$/, '');
+      let markdown = null;
+      for (const name of names) {
+        try {
+          const res = await fetch(`https://raw.githubusercontent.com/${repo}/HEAD/${name}`, {
+            signal: AbortSignal.timeout(10000),
+            headers: { 'User-Agent': 'awesome-digital-tools-build' },
+          });
+          if (res.ok) {
+            markdown = await res.text();
+            break;
+          }
+        } catch {
+          /* try next candidate */
+        }
+      }
+      if (markdown) {
+        if (markdown.length > README_LIMIT) markdown = `${markdown.slice(0, README_LIMIT)}\n\n…`;
+        fetched += 1;
+      } else {
+        missing += 1;
+      }
+      cache[t.id] = {
+        repo,
+        fetchedAt: new Date().toISOString(),
+        url: `https://github.com/${repo}#readme`,
+        markdown,
+      };
+    }
+  }
+
+  await Promise.all(Array.from({ length: 8 }, worker));
+  writeFileSync(readmesPath, JSON.stringify(cache));
+  console.log(`[sync] READMEs: ${fetched} fetched, ${missing} without README, ${targets.length} source repos`);
+}
+
+await syncReadmes(catalog);
