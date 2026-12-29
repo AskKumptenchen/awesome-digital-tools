@@ -157,6 +157,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: verified as of 2026-12-28
 
+## BestJSON
+- id: bestjson
+- website: https://bestjson.com
+- repository: none
+- categories: browser-utilities
+- summary: Browser utilities for inspecting saved JSON responses: format and validate the text while retaining original number tokens, with an explicit precision warning before structural conversion.
+- pricing: free; licence: unknown; open source: False; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-29
+
 ## Bitwarden
 - id: bitwarden
 - website: https://bitwarden.com

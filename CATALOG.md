@@ -1,6 +1,6 @@
 # Catalog
 
-Generated index of 208 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 209 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
@@ -9,7 +9,7 @@ Generated index of 208 reviewed tools, grouped by category. The source of truth 
 - [Artificial Intelligence](#artificial-intelligence) (49)
 - [Developer Tools](#developer-tools) (125)
 - [Infrastructure](#infrastructure) (93)
-- [Everyday Digital Tools](#everyday-tools) (39)
+- [Everyday Digital Tools](#everyday-tools) (40)
 - [Business and Startup Tools](#business-startup) (29)
 - [Privacy and Security](#privacy-security) (23)
 - [Agent Ecosystem](#agent-ecosystem) (40)
@@ -593,6 +593,7 @@ Bookmarklets, extensions and in-browser helpers.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [BestJSON](https://bestjson.com) | Browser utilities for inspecting saved JSON responses: format and validate the text while retaining original number tokens, with an explicit precision warning before structural conversion. | — | free |
 | [CyberChef](https://gchq.github.io/CyberChef) | Browser 'cyber swiss army knife' for encoding, decoding, hashing, compressing and transforming data without uploading it. | Apache-2.0 | open\_source |
 | [DevDocs](https://devdocs.io) | Searchable documentation browser covering hundreds of APIs, languages and tools, usable offline. | MPL-2.0 | open\_source |
 | [Hoppscotch](https://hoppscotch.io) | Browser-based client for HTTP, GraphQL and WebSocket that can be installed as a PWA or self-hosted. | MIT | open\_source |

@@ -4,10 +4,11 @@ Part of **Everyday Digital Tools**.
 
 Bookmarklets, extensions and in-browser helpers.
 
-12 listed tools · generated from `data/tools/` on 2026-12-29 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+13 listed tools · generated from `data/tools/` on 2026-12-29 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
+| [BestJSON](https://bestjson.com) | Browser utilities for inspecting saved JSON responses: format and validate the text while retaining original number tokens, with an explicit precision warning before structural conversion. | — | free | unknown |
 | [CyberChef](https://gchq.github.io/CyberChef) | Browser 'cyber swiss army knife' for encoding, decoding, hashing, compressing and transforming data without uploading it. | Apache-2.0 | open\_source | unknown |
 | [DevDocs](https://devdocs.io) | Searchable documentation browser covering hundreds of APIs, languages and tools, usable offline. | MPL-2.0 | open\_source | yes |
 | [Hoppscotch](https://hoppscotch.io) | Browser-based client for HTTP, GraphQL and WebSocket that can be installed as a PWA or self-hosted. | MIT | open\_source | yes |

@@ -27,23 +27,24 @@ Tell us when something is wrong and we will fix it: the fix is one JSON field, n
 
 ## What is in it
 
-**208 reviewed tools** · 169 open source · 73 self-hostable · 9 free to use · 7 with MCP support · 113 marked verified (claims backed by official text or repository metadata on the date shown).
+**209 reviewed tools** · 169 open source · 73 self-hostable · 10 free to use · 7 with MCP support · 113 marked verified (claims backed by official text or repository metadata on the date shown).
 
 | Category | Tools | What it covers |
 |---|---:|---|
 | [Artificial Intelligence](categories/artificial-intelligence.md) | 49 | AI assistants, agents, generators, local models and the infrastructure around them. |
 | [Developer Tools](categories/developer-tools.md) | 125 | Everything used to write, test, debug, ship and document software. |
 | [Infrastructure](categories/infrastructure.md) | 93 | Self-hosting, containers, databases, observability and deployment. |
-| [Everyday Digital Tools](categories/everyday-tools.md) | 39 | Practical utilities for documents, media and files — mostly free, many browser-based. |
+| [Everyday Digital Tools](categories/everyday-tools.md) | 40 | Practical utilities for documents, media and files — mostly free, many browser-based. |
 | [Business and Startup Tools](categories/business-startup.md) | 29 | Tools for building, selling, marketing and running a small company. |
 | [Privacy and Security](categories/privacy-security.md) | 23 | Encryption, authentication, auditing and tools that keep data on your device. |
 | [Agent Ecosystem](categories/agent-ecosystem.md) | 40 | MCP servers, agent frameworks, memory, orchestration and the registries that index them. |
 | [Other Categories](categories/other.md) | 42 | Desktop and mobile apps, browser extensions, design, data and collaboration. |
 
-All 208 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools.json`](exports/tools.json)
+All 209 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools.json`](exports/tools.json)
 
 ### Recently added
 
+- [BestJSON](data/tools/bestjson.json) — Browser utilities for inspecting saved JSON responses: format and validate the text while retaining original n
 - [yq](data/tools/yq.json) — Command-line YAML, JSON and XML processor with jq-style syntax.
 - [whisper.cpp](data/tools/whisper-cpp.json) — C/C++ port of Whisper for CPU and Apple silicon inference with no Python dependency.
 - [vLLM](data/tools/vllm.json) — High-throughput LLM inference server using paged attention and continuous batching, with an OpenAI-compatible
@@ -51,7 +52,6 @@ All 208 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools
 - [uBlock Origin](data/tools/ublock-origin.json) — Wide-spectrum content blocker for browsers that blocks ads, trackers and malware domains using filter lists.
 - [tokei](data/tools/tokei.json) — Counts lines of code, comments and blank lines by language across a repository.
 - [tldraw](data/tools/tldraw.json) — Infinite-canvas whiteboard with an embeddable SDK for building custom drawing apps.
-- [ripgrep](data/tools/ripgrep.json) — Recursive regular-expression search that respects .gitignore files by default.
 
 ### Collections with a stated criterion
 
