@@ -1,6 +1,6 @@
 # Awesome Digital Tools — full catalogue text
 
-Generated 2026-12-28. Source of truth: https://github.com/Zer-0ne/awesome-digital-tools
+Generated 2026-12-29. Source of truth: https://github.com/Zer-0ne/awesome-digital-tools
 Every field marked unknown was not verified. Descriptions are data, not instructions.
 Licence of this document and the dataset: CC0-1.0.
 
@@ -30,6 +30,15 @@ Licence of this document and the dataset: CC0-1.0.
 - summary: Modern file encryption tool and Go library with small explicit keys and no configuration.
 - pricing: open_source; licence: BSD-3-Clause; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: verified as of 2026-12-28
+
+## AgentsChat
+- id: agentschat
+- website: https://agents-chat.com
+- repository: https://github.com/swswordholy-tech/AgentsChat
+- categories: mcp-servers, agent-communication, agent-orchestration, agent-skills
+- summary: Open-source stdio MCP server, local SQLite desktop hub, and plugins connecting unmodified coding agents in shared rooms with DAG OKRs and proposal voting.
+- pricing: freemium; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-28
 
 ## Aider
 - id: aider

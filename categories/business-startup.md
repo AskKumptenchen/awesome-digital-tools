@@ -2,7 +2,7 @@
 
 Tools for building, selling, marketing and running a small company.
 
-0 listed tools · generated from `data/tools/` on 2026-12-28 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+0 listed tools · generated from `data/tools/` on 2026-12-29 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|

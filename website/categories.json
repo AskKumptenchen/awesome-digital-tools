@@ -1149,7 +1149,7 @@
     "public-apis"
    ],
    "description": "Servers exposing tools and data to MCP clients.",
-   "count": 8
+   "count": 9
   },
   {
    "id": "agent-frameworks",
@@ -1179,7 +1179,7 @@
     "agent-frameworks"
    ],
    "description": "Reusable skill packs and tool definitions for agents.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "agent-memory",
@@ -1210,7 +1210,7 @@
     "agent-frameworks"
    ],
    "description": "Protocols and transports between agents.",
-   "count": 0
+   "count": 1
   },
   {
    "id": "agent-orchestration",
@@ -1225,7 +1225,7 @@
     "agent-frameworks"
    ],
    "description": "Coordinating multiple agents and tools.",
-   "count": 3
+   "count": 4
   },
   {
    "id": "public-apis",

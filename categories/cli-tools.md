@@ -4,7 +4,7 @@ Part of **Developer Tools**.
 
 Terminal utilities and command-line applications.
 
-31 listed tools · generated from `data/tools/` on 2026-12-28 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+31 listed tools · generated from `data/tools/` on 2026-12-29 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
