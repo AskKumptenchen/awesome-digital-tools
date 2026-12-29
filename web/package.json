@@ -1,0 +1,29 @@
+{
+  "name": "awesome-digital-tools-web",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "sync": "node scripts/sync-data.mjs",
+    "predev": "node scripts/sync-data.mjs",
+    "dev": "next dev --port 3210",
+    "prebuild": "node scripts/sync-data.mjs",
+    "build": "next build",
+    "build:pages": "NEXT_PUBLIC_BASE_PATH=/awesome-digital-tools next build",
+    "start": "next start --port 3210",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "motion": "^15.0.3",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.0"
+  }
+}
