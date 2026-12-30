@@ -1,6 +1,6 @@
 # Catalog
 
-Generated index of 214 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 215 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
@@ -10,9 +10,9 @@ Generated index of 214 reviewed tools, grouped by category. The source of truth 
 - [Developer Tools](#developer-tools) (128)
 - [Infrastructure](#infrastructure) (93)
 - [Everyday Digital Tools](#everyday-tools) (41)
-- [Business and Startup Tools](#business-startup) (31)
+- [Business and Startup Tools](#business-startup) (33)
 - [Privacy and Security](#privacy-security) (23)
-- [Agent Ecosystem](#agent-ecosystem) (44)
+- [Agent Ecosystem](#agent-ecosystem) (45)
 - [Other Categories](#other) (42)
 
 ## Artificial Intelligence
@@ -657,6 +657,7 @@ Hosted subscription software.
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
 | [Baserow](https://baserow.io) | Open-source no-code database and Airtable alternative with a hosted or self-hosted deployment. | MIT | open\_source |
+| [BulkPublish](https://bulkpublish.com) | Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics. | — | freemium |
 | [Cal.com](https://cal.com) | Scheduling infrastructure with booking pages, calendar sync and a self-hostable server. | MIT | open\_source |
 | [Ghost](https://ghost.org) | Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted. | MIT | open\_source |
 | [Mintlify](https://mintlify.com) | Hosted documentation platform that generates API references from OpenAPI and MDX content. | — | freemium |
@@ -680,6 +681,7 @@ Campaign tools, email marketing and landing pages.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [BulkPublish](https://bulkpublish.com) | Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics. | — | freemium |
 | [Formbricks](https://formbricks.com) | Survey and experience-management platform with in-app micro-surveys, link surveys and an API. | AGPL-3.0 | open\_source |
 | [Ghost](https://ghost.org) | Publishing platform and newsletter tool for blogs and paid subscriptions, self-hosted or hosted. | MIT | open\_source |
 | [Listmonk](https://listmonk.app) | Self-hosted newsletter and mailing-list manager with a single binary, PostgreSQL storage and an API. | AGPL-3.0 | open\_source |
@@ -841,6 +843,7 @@ Servers exposing tools and data to MCP clients.
 |---|---|---|---|
 | [AgentsChat](https://agents-chat.com) | Open-source stdio MCP server, local SQLite desktop hub, and plugins connecting unmodified coding agents in shared rooms with DAG OKRs and proposal voting. | Apache-2.0 | freemium |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Large community list of MCP servers with a legend for programming-language and operating-system support. | MIT | open\_source |
+| [BulkPublish](https://bulkpublish.com) | Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics. | — | freemium |
 | [Context7](https://context7.com) | MCP server and hosted service that injects up-to-date library documentation into prompts. | MIT | open\_source |
 | [Eventtia MCP](https://eventtia.com/mcp-server) | Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform. | — | unknown |
 | [FastMCP](https://gofastmcp.com) | Python framework for building MCP servers and clients with decorators, typed tools and OAuth support. | Apache-2.0 | open\_source |

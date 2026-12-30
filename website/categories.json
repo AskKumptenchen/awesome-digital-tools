@@ -818,7 +818,7 @@
     "crm"
    ],
    "description": "Hosted subscription software.",
-   "count": 9
+   "count": 10
   },
   {
    "id": "startup-resources",
@@ -864,7 +864,7 @@
     "startup-resources"
    ],
    "description": "Campaign tools, email marketing and landing pages.",
-   "count": 3
+   "count": 4
   },
   {
    "id": "analytics",
@@ -1149,7 +1149,7 @@
     "public-apis"
    ],
    "description": "Servers exposing tools and data to MCP clients.",
-   "count": 12
+   "count": 13
   },
   {
    "id": "agent-frameworks",
