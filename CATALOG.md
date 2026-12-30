@@ -1,6 +1,6 @@
 # Catalog
 
-Generated index of 212 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 213 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
@@ -10,9 +10,9 @@ Generated index of 212 reviewed tools, grouped by category. The source of truth 
 - [Developer Tools](#developer-tools) (128)
 - [Infrastructure](#infrastructure) (93)
 - [Everyday Digital Tools](#everyday-tools) (40)
-- [Business and Startup Tools](#business-startup) (29)
+- [Business and Startup Tools](#business-startup) (30)
 - [Privacy and Security](#privacy-security) (23)
-- [Agent Ecosystem](#agent-ecosystem) (43)
+- [Agent Ecosystem](#agent-ecosystem) (44)
 - [Other Categories](#other) (42)
 
 ## Artificial Intelligence
@@ -645,6 +645,10 @@ Sending files directly or through short-lived links.
 
 Tools for building, selling, marketing and running a small company.
 
+| Tool | Description | Categories | Licence |
+|---|---|---|---|
+| [Eventtia MCP](https://eventtia.com/mcp-server) | Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform. | mcp-servers, business-startup | — |
+
 ### SaaS Products
 
 Hosted subscription software.
@@ -829,6 +833,7 @@ Servers exposing tools and data to MCP clients.
 | [AgentsChat](https://agents-chat.com) | Open-source stdio MCP server, local SQLite desktop hub, and plugins connecting unmodified coding agents in shared rooms with DAG OKRs and proposal voting. | Apache-2.0 | freemium |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Large community list of MCP servers with a legend for programming-language and operating-system support. | MIT | open\_source |
 | [Context7](https://context7.com) | MCP server and hosted service that injects up-to-date library documentation into prompts. | MIT | open\_source |
+| [Eventtia MCP](https://eventtia.com/mcp-server) | Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform. | — | unknown |
 | [FastMCP](https://gofastmcp.com) | Python framework for building MCP servers and clients with decorators, typed tools and OAuth support. | Apache-2.0 | open\_source |
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | Official MCP server that exposes GitHub repositories, issues, pull requests and code search to MCP clients. | MIT | open\_source |
 | [Health Vietnam](https://healthvietnam.com/en) | Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server. | CC-BY-4.0 | free |

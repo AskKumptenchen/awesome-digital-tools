@@ -4,13 +4,14 @@ Part of **Agent Ecosystem**.
 
 Servers exposing tools and data to MCP clients.
 
-11 listed tools · generated from `data/tools/` on 2026-12-30 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+12 listed tools · generated from `data/tools/` on 2026-12-30 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
 | [AgentsChat](https://agents-chat.com) | Open-source stdio MCP server, local SQLite desktop hub, and plugins connecting unmodified coding agents in shared rooms with DAG OKRs and proposal voting. | Apache-2.0 | freemium | yes |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Large community list of MCP servers with a legend for programming-language and operating-system support. | MIT | open\_source | unknown |
 | [Context7](https://context7.com) | MCP server and hosted service that injects up-to-date library documentation into prompts. | MIT | open\_source | unknown |
+| [Eventtia MCP](https://eventtia.com/mcp-server) | Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform. | — | unknown | no |
 | [FastMCP](https://gofastmcp.com) | Python framework for building MCP servers and clients with decorators, typed tools and OAuth support. | Apache-2.0 | open\_source | unknown |
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | Official MCP server that exposes GitHub repositories, issues, pull requests and code search to MCP clients. | MIT | open\_source | unknown |
 | [Health Vietnam](https://healthvietnam.com/en) | Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server. | CC-BY-4.0 | free | unknown |

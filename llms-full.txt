@@ -490,6 +490,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: open_source; licence: GPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
+## Eventtia MCP
+- id: eventtia-mcp
+- website: https://eventtia.com/mcp-server
+- repository: https://github.com/Eventtia/connect-mcp-server
+- categories: mcp-servers, business-startup
+- summary: Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform.
+- pricing: unknown; licence: unknown; open source: False; self-hosted: False; no signup: False; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
+
 ## Excalidraw
 - id: excalidraw
 - website: https://excalidraw.com

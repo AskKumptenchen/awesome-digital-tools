@@ -803,7 +803,7 @@
    "aliases": [],
    "related": [],
    "description": "Tools for building, selling, marketing and running a small company.",
-   "count": 0
+   "count": 1
   },
   {
    "id": "saas",
@@ -1149,7 +1149,7 @@
     "public-apis"
    ],
    "description": "Servers exposing tools and data to MCP clients.",
-   "count": 11
+   "count": 12
   },
   {
    "id": "agent-frameworks",
