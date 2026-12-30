@@ -1,18 +1,18 @@
 # Catalog
 
-Generated index of 210 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 211 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
 ## Contents
 
 - [Artificial Intelligence](#artificial-intelligence) (49)
-- [Developer Tools](#developer-tools) (127)
+- [Developer Tools](#developer-tools) (128)
 - [Infrastructure](#infrastructure) (93)
 - [Everyday Digital Tools](#everyday-tools) (40)
 - [Business and Startup Tools](#business-startup) (29)
 - [Privacy and Security](#privacy-security) (23)
-- [Agent Ecosystem](#agent-ecosystem) (40)
+- [Agent Ecosystem](#agent-ecosystem) (42)
 - [Other Categories](#other) (42)
 
 ## Artificial Intelligence
@@ -230,6 +230,7 @@ Terminal utilities and command-line applications.
 | [ImageMagick](https://imagemagick.org) | Command-line suite for converting, resizing, cropping and compositing images in more than 200 formats. | — | open\_source |
 | [jq](https://jqlang.github.io/jq) | Command-line JSON processor for filtering, transforming and formatting JSON. | MIT | open\_source |
 | [just](https://just.systems) | Command runner that saves project recipes in a Justfile and runs them with tab completion. | CC0-1.0 | open\_source |
+| [Keenable](https://keenable.ai) | Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP. | — | freemium |
 | [Lazygit](https://github.com/jesseduffield/lazygit) | Terminal UI for staging hunks, resolving conflicts, rebasing and browsing Git history. | MIT | open\_source |
 | [micro](https://micro-editor.github.io) | Terminal editor with familiar keyboard shortcuts, mouse support and a plugin system. | MIT | open\_source |
 | [Neovim](https://neovim.io) | Terminal text editor derived from Vim with Lua configuration, an LSP client and a remote API. | — | open\_source |
@@ -821,6 +822,7 @@ Servers exposing tools and data to MCP clients.
 | [FastMCP](https://gofastmcp.com) | Python framework for building MCP servers and clients with decorators, typed tools and OAuth support. | Apache-2.0 | open\_source |
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | Official MCP server that exposes GitHub repositories, issues, pull requests and code search to MCP clients. | MIT | open\_source |
 | [Health Vietnam](https://healthvietnam.com/en) | Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server. | CC-BY-4.0 | free |
+| [Keenable](https://keenable.ai) | Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP. | — | freemium |
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project. | Apache-2.0 | open\_source |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io) | Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface. | Apache-2.0 | open\_source |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots. | Apache-2.0 | open\_source |
@@ -886,6 +888,7 @@ Publicly available APIs with free tiers.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [Keenable](https://keenable.ai) | Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP. | — | freemium |
 | [Public APIs list](https://public-apis.io) | Community-maintained Markdown list of free public APIs grouped by category, with authentication and TLS columns. | MIT | open\_source |
 
 ### Browser Agents

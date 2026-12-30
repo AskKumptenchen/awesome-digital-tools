@@ -269,7 +269,7 @@
     "automation"
    ],
    "description": "Terminal utilities and command-line applications.",
-   "count": 31
+   "count": 32
   },
   {
    "id": "sdks",
@@ -1149,7 +1149,7 @@
     "public-apis"
    ],
    "description": "Servers exposing tools and data to MCP clients.",
-   "count": 9
+   "count": 10
   },
   {
    "id": "agent-frameworks",
@@ -1240,7 +1240,7 @@
     "agent-frameworks"
    ],
    "description": "Publicly available APIs with free tiers.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "browser-agents",

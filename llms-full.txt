@@ -868,6 +868,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: open_source; licence: AGPL-3.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: verified as of 2026-12-28
 
+## Keenable
+- id: keenable
+- website: https://keenable.ai
+- repository: https://github.com/keenableai/keenable-sdk
+- categories: public-apis, mcp-servers, cli-tools
+- summary: Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: True; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
+
 ## KeePassXC
 - id: keepassxc
 - website: https://keepassxc.org
