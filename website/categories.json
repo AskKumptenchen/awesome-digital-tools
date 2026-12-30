@@ -747,7 +747,7 @@
     "file-converters"
    ],
    "description": "Online calculators and unit converters.",
-   "count": 1
+   "count": 2
   },
   {
    "id": "browser-utilities",
@@ -1002,7 +1002,7 @@
     "startup-resources"
    ],
    "description": "Storefronts, payments and product catalogues.",
-   "count": 0
+   "count": 1
   },
   {
    "id": "privacy-security",

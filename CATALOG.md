@@ -1,6 +1,6 @@
 # Catalog
 
-Generated index of 213 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 214 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
@@ -9,8 +9,8 @@ Generated index of 213 reviewed tools, grouped by category. The source of truth 
 - [Artificial Intelligence](#artificial-intelligence) (52)
 - [Developer Tools](#developer-tools) (128)
 - [Infrastructure](#infrastructure) (93)
-- [Everyday Digital Tools](#everyday-tools) (40)
-- [Business and Startup Tools](#business-startup) (30)
+- [Everyday Digital Tools](#everyday-tools) (41)
+- [Business and Startup Tools](#business-startup) (31)
 - [Privacy and Security](#privacy-security) (23)
 - [Agent Ecosystem](#agent-ecosystem) (44)
 - [Other Categories](#other) (42)
@@ -598,6 +598,7 @@ Online calculators and unit converters.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app) | Free browser calculator that shows what packaging EPR registration costs per EU country for sellers shipping physical goods into Europe, with published all-in prices (Germany €149/yr, France €190/yr, Spain €199/yr) and source links. | — | free |
 | [Health Vietnam](https://healthvietnam.com/en) | Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server. | CC-BY-4.0 | free |
 
 ### Browser Utilities
@@ -740,6 +741,14 @@ Connecting apps and automating steps.
 |---|---|---|---|
 | [Activepieces](https://activepieces.com) | MIT-licensed workflow automation with pieces for common SaaS tools and an AI step. | MIT | open\_source |
 | [n8n](https://n8n.io) | Node-based workflow automation that connects APIs and can call models, runnable self-hosted or as a hosted service. | Sustainable Use License | freemium |
+
+### E-commerce
+
+Storefronts, payments and product catalogues.
+
+| Tool | Description | Licence | Pricing |
+|---|---|---|---|
+| [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app) | Free browser calculator that shows what packaging EPR registration costs per EU country for sellers shipping physical goods into Europe, with published all-in prices (Germany €149/yr, France €190/yr, Spain €199/yr) and source links. | — | free |
 
 ## Privacy and Security
 
