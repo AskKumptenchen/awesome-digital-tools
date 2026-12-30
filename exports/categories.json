@@ -1149,7 +1149,7 @@
     "public-apis"
    ],
    "description": "Servers exposing tools and data to MCP clients.",
-   "count": 13
+   "count": 14
   },
   {
    "id": "agent-frameworks",
@@ -1271,7 +1271,7 @@
     "agent-frameworks"
    ],
    "description": "Registries and indexes of tools, servers and APIs.",
-   "count": 4
+   "count": 5
   },
   {
    "id": "other",

@@ -1,6 +1,6 @@
 # Catalog
 
-Generated index of 215 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 216 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
@@ -12,7 +12,7 @@ Generated index of 215 reviewed tools, grouped by category. The source of truth 
 - [Everyday Digital Tools](#everyday-tools) (41)
 - [Business and Startup Tools](#business-startup) (33)
 - [Privacy and Security](#privacy-security) (23)
-- [Agent Ecosystem](#agent-ecosystem) (45)
+- [Agent Ecosystem](#agent-ecosystem) (47)
 - [Other Categories](#other) (42)
 
 ## Artificial Intelligence
@@ -842,6 +842,7 @@ Servers exposing tools and data to MCP clients.
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
 | [AgentsChat](https://agents-chat.com) | Open-source stdio MCP server, local SQLite desktop hub, and plugins connecting unmodified coding agents in shared rooms with DAG OKRs and proposal voting. | Apache-2.0 | freemium |
+| [Altworthy](https://altworthy.com) | People leaving Big Tech can search for replacements for apps such as Gmail and compare up to four products. Each comparison links ownership, price and licensing details to dated sources. | — | free |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Large community list of MCP servers with a legend for programming-language and operating-system support. | MIT | open\_source |
 | [BulkPublish](https://bulkpublish.com) | Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shared inbox for comments and messages and per-post analytics. | — | freemium |
 | [Context7](https://context7.com) | MCP server and hosted service that injects up-to-date library documentation into prompts. | MIT | open\_source |
@@ -938,6 +939,7 @@ Registries and indexes of tools, servers and APIs.
 
 | Tool | Description | Licence | Pricing |
 |---|---|---|---|
+| [Altworthy](https://altworthy.com) | People leaving Big Tech can search for replacements for apps such as Gmail and compare up to four products. Each comparison links ownership, price and licensing details to dated sources. | — | free |
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Large community list of MCP servers with a legend for programming-language and operating-system support. | MIT | open\_source |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io) | Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface. | Apache-2.0 | open\_source |
 | [Public APIs list](https://public-apis.io) | Community-maintained Markdown list of free public APIs grouped by category, with authentication and TLS columns. | MIT | open\_source |
