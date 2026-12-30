@@ -958,6 +958,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: verified as of 2026-12-28
 
+## Leadsets
+- id: leadsets
+- website: https://leadsets.ai
+- repository: none
+- categories: mcp-servers
+- summary: Hosted data service for finding B2B prospects, enriching people and company records, and checking work email addresses through an API or MCP.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: None; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
+
 ## Lefthook
 - id: lefthook
 - website: https://lefthook.dev

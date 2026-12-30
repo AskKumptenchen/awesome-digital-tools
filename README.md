@@ -27,7 +27,7 @@ Tell us when something is wrong and we will fix it: the fix is one JSON field, n
 
 ## What is in it
 
-**216 reviewed tools** · 170 open source · 73 self-hostable · 12 free to use · 12 with MCP support · 113 marked verified (claims backed by official text or repository metadata on the date shown).
+**217 reviewed tools** · 170 open source · 73 self-hostable · 12 free to use · 13 with MCP support · 113 marked verified (claims backed by official text or repository metadata on the date shown).
 
 | Category | Tools | What it covers |
 |---|---:|---|
@@ -37,21 +37,21 @@ Tell us when something is wrong and we will fix it: the fix is one JSON field, n
 | [Everyday Digital Tools](categories/everyday-tools.md) | 41 | Practical utilities for documents, media and files — mostly free, many browser-based. |
 | [Business and Startup Tools](categories/business-startup.md) | 33 | Tools for building, selling, marketing and running a small company. |
 | [Privacy and Security](categories/privacy-security.md) | 23 | Encryption, authentication, auditing and tools that keep data on your device. |
-| [Agent Ecosystem](categories/agent-ecosystem.md) | 47 | MCP servers, agent frameworks, memory, orchestration and the registries that index them. |
+| [Agent Ecosystem](categories/agent-ecosystem.md) | 48 | MCP servers, agent frameworks, memory, orchestration and the registries that index them. |
 | [Other Categories](categories/other.md) | 42 | Desktop and mobile apps, browser extensions, design, data and collaboration. |
 
-All 216 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools.json`](exports/tools.json)
+All 217 entries: [`CATALOG.md`](CATALOG.md) · machine-readable: [`exports/tools.json`](exports/tools.json)
 
 ### Recently added
 
 - [Prism](data/tools/prism.json) — Local accessibility and translation testing dashboard that renders pages with Playwright and axe-core, flags c
 - [MartLLM](data/tools/martllm.json) — Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with
+- [Leadsets](data/tools/leadsets.json) — Hosted data service for finding B2B prospects, enriching people and company records, and checking work email a
 - [Keenable](data/tools/keenable.json) — Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdo
 - [Eventtia MCP](data/tools/eventtia-mcp.json) — Official hosted MCP server that lets AI assistants manage events, attendees, registrations, agendas, check-ins
 - [EU EPR Cost Calculator](data/tools/eu-epr-cost-calculator.json) — Free browser calculator that shows what packaging EPR registration costs per EU country for sellers shipping p
 - [BulkPublish](data/tools/bulkpublish.json) — Web app, REST API and hosted MCP server for scheduling and publishing posts to 15 social networks, with a shar
 - [Altworthy](data/tools/altworthy.json) — People leaving Big Tech can search for replacements for apps such as Gmail and compare up to four products. Ea
-- [BestJSON](data/tools/bestjson.json) — Browser utilities for inspecting saved JSON responses: format and validate the text while retaining original n
 
 ### Collections with a stated criterion
 

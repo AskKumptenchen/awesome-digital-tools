@@ -4,7 +4,7 @@
  "version": "1.0.0",
  "schema_version": "1.0.0",
  "generated_at": "2026-12-30T00:00:00Z",
- "count": 216,
+ "count": 217,
  "license": "CC0-1.0",
  "source": "https://github.com/Zer-0ne/awesome-digital-tools",
  "schema": "https://github.com/Zer-0ne/awesome-digital-tools/blob/main/schema/tool.schema.json",
@@ -7487,6 +7487,46 @@
    "added_at": "2026-12-28",
    "updated_at": "2026-12-28",
    "status": "active"
+  },
+  {
+   "$schema_version": "1.0.0",
+   "id": "leadsets",
+   "name": "Leadsets",
+   "description": "Hosted data service for finding B2B prospects, enriching people and company records, and checking work email addresses through an API or MCP.",
+   "website": "https://leadsets.ai",
+   "repository": null,
+   "documentation": "https://leadsets.ai/docs/mcp",
+   "categories": [
+    "mcp-servers"
+   ],
+   "pricing": {
+    "model": "freemium",
+    "free_plan": true,
+    "price": null,
+    "currency": null,
+    "limitations": []
+   },
+   "integrations": {
+    "api": true,
+    "api_documentation": "https://leadsets.ai/docs",
+    "mcp": true,
+    "mcp_endpoint": "https://mcp.leadsets.ai",
+    "cli": null,
+    "webhooks": null
+   },
+   "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-30",
+    "sources": [
+     "https://leadsets.ai",
+     "https://leadsets.ai/docs/mcp"
+    ]
+   },
+   "submitted_by": "asveloper",
+   "maintainer_affiliation": true,
+   "status": "active",
+   "added_at": "2026-12-30",
+   "updated_at": "2026-12-30"
   },
   {
    "$schema_version": "1.0.0",
