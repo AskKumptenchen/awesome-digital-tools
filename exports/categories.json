@@ -192,7 +192,7 @@
    "aliases": [],
    "related": [],
    "description": "Everything used to write, test, debug, ship and document software.",
-   "count": 15
+   "count": 16
   },
   {
    "id": "api-testing",
@@ -316,7 +316,7 @@
     "api-development"
    ],
    "description": "Test runners, fixtures and browser automation.",
-   "count": 8
+   "count": 9
   },
   {
    "id": "developer-productivity",

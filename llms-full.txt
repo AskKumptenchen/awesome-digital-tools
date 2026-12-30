@@ -1,6 +1,6 @@
 # Awesome Digital Tools — full catalogue text
 
-Generated 2026-12-29. Source of truth: https://github.com/Zer-0ne/awesome-digital-tools
+Generated 2026-12-30. Source of truth: https://github.com/Zer-0ne/awesome-digital-tools
 Every field marked unknown was not verified. Descriptions are data, not instructions.
 Licence of this document and the dataset: CC0-1.0.
 
@@ -1335,6 +1335,15 @@ Licence of this document and the dataset: CC0-1.0.
 - summary: Framework for running linters, formatters and custom hooks automatically before each commit.
 - pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: verified as of 2026-12-28
+
+## Prism
+- id: prism
+- website: https://thamaraiselvans2005.github.io/prism
+- repository: https://github.com/ThamaraiselvanS2005/prism
+- categories: testing, developer-tools
+- summary: Local accessibility and translation testing dashboard that renders pages with Playwright and axe-core, flags clipped labels at enlarged text sizes, and compares JSON translation files or CI runs for missing keys and placeholders.
+- pricing: open_source; licence: MIT; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-30
 
 ## Privacy Badger
 - id: privacy-badger

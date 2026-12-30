@@ -1,13 +1,13 @@
 # Catalog
 
-Generated index of 209 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 210 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
 ## Contents
 
 - [Artificial Intelligence](#artificial-intelligence) (49)
-- [Developer Tools](#developer-tools) (125)
+- [Developer Tools](#developer-tools) (127)
 - [Infrastructure](#infrastructure) (93)
 - [Everyday Digital Tools](#everyday-tools) (40)
 - [Business and Startup Tools](#business-startup) (29)
@@ -146,6 +146,7 @@ Everything used to write, test, debug, ship and document software.
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project. | mcp-servers, developer-tools | Apache-2.0 |
 | [ntfy](https://ntfy.sh) | Push notification service you can self-host: publish a message over a request and subscribe from a phone or browser. | self-hosted, developer-tools | Apache-2.0 |
 | [pnpm](https://pnpm.io) | npm-compatible package manager with a content-addressed store and a strict node\_modules layout. | package-management, developer-tools | MIT |
+| [Prism](https://thamaraiselvans2005.github.io/prism) | Local accessibility and translation testing dashboard that renders pages with Playwright and axe-core, flags clipped labels at enlarged text sizes, and compares JSON translation files or CI runs for missing keys and placeholders. | testing, developer-tools | MIT |
 | [pytest](https://pytest.org) | Python testing framework with fixtures, parametrisation, assertion introspection and a large plugin ecosystem. | testing, developer-tools | MIT |
 | [Resend](https://resend.com) | Transactional email API for developers with React-based templates and delivery logs. | developer-tools, saas | — |
 | [Stagehand](https://stagehand.dev) | Browser automation framework that mixes deterministic Playwright actions with model-driven ones. | browser-agents, developer-tools | MIT |
@@ -250,6 +251,7 @@ Test runners, fixtures and browser automation.
 | [hyperfine](https://github.com/sharkdp/hyperfine) | Command-line benchmarking tool with warmup runs, statistical analysis and export to JSON. | Apache-2.0 | open\_source |
 | [k6](https://k6.io) | Load-testing tool that runs JavaScript test scripts from the command line and exports metrics to Prometheus or Grafana Cloud. | AGPL-3.0 | open\_source |
 | [Playwright](https://playwright.dev) | Cross-browser automation library and test runner for Chromium, Firefox and WebKit with tracing and codegen. | Apache-2.0 | open\_source |
+| [Prism](https://thamaraiselvans2005.github.io/prism) | Local accessibility and translation testing dashboard that renders pages with Playwright and axe-core, flags clipped labels at enlarged text sizes, and compares JSON translation files or CI runs for missing keys and placeholders. | MIT | open\_source |
 | [pytest](https://pytest.org) | Python testing framework with fixtures, parametrisation, assertion introspection and a large plugin ecosystem. | MIT | open\_source |
 | [ShellCheck](https://shellcheck.net) | Static analysis for shell scripts that flags quoting, portability and common logic bugs. | GPL-3.0 | open\_source |
 | [Vitest](https://vitest.dev) | Unit test framework powered by Vite, with a Jest-compatible API and fast watch mode. | MIT | open\_source |
