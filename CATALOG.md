@@ -1,18 +1,18 @@
 # Catalog
 
-Generated index of 211 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 212 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
 ## Contents
 
-- [Artificial Intelligence](#artificial-intelligence) (49)
+- [Artificial Intelligence](#artificial-intelligence) (52)
 - [Developer Tools](#developer-tools) (128)
 - [Infrastructure](#infrastructure) (93)
 - [Everyday Digital Tools](#everyday-tools) (40)
 - [Business and Startup Tools](#business-startup) (29)
 - [Privacy and Security](#privacy-security) (23)
-- [Agent Ecosystem](#agent-ecosystem) (42)
+- [Agent Ecosystem](#agent-ecosystem) (43)
 - [Other Categories](#other) (42)
 
 ## Artificial Intelligence
@@ -47,8 +47,17 @@ Image generation, editing and upscaling.
 |---|---|---|---|
 | [ComfyUI](https://comfy.org) | Node-based interface for image diffusion workflows that run locally and can be scripted through an API. | GPL-3.0 | open\_source |
 | [InvokeAI](https://invoke.com) | Local image generation studio with a unified canvas, model management and a web interface. | Apache-2.0 | open\_source |
+| [MartLLM](https://martllm.com) | Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents. | — | paid |
 | [Stable Diffusion web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Feature-rich browser interface for running Stable Diffusion models locally with extensions and an API. | AGPL-3.0 | open\_source |
 | [Tesseract OCR](https://tesseract-ocr.github.io) | Open-source OCR engine with command-line and library interfaces; ships trained data for more than 100 languages. | Apache-2.0 | open\_source |
+
+### AI Video Tools
+
+Video generation, editing and lip-sync.
+
+| Tool | Description | Licence | Pricing |
+|---|---|---|---|
+| [MartLLM](https://martllm.com) | Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents. | — | paid |
 
 ### AI Audio Tools
 
@@ -88,6 +97,7 @@ Serving, routing, caching and evaluating models.
 | [Hugging Face Hub](https://huggingface.co) | Hosted hub for models, datasets and demonstration apps, with an API and CLI for downloading and publishing. | — | freemium |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | C/C++ inference library for running quantised LLMs on CPUs, GPUs and Apple silicon, with a server mode and CLI. | MIT | open\_source |
 | [LocalAI](https://localai.io) | Drop-in OpenAI-compatible API server for local models covering text, images, audio and embeddings. | MIT | open\_source |
+| [MartLLM](https://martllm.com) | Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents. | — | paid |
 | [Ollama](https://ollama.com) | Runs open-weight language models locally with one command, a local API and a model library. | MIT | open\_source |
 | [vLLM](https://vllm.ai) | High-throughput LLM inference server using paged attention and continuous batching, with an OpenAI-compatible API. | Apache-2.0 | open\_source |
 
@@ -823,6 +833,7 @@ Servers exposing tools and data to MCP clients.
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | Official MCP server that exposes GitHub repositories, issues, pull requests and code search to MCP clients. | MIT | open\_source |
 | [Health Vietnam](https://healthvietnam.com/en) | Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server. | CC-BY-4.0 | free |
 | [Keenable](https://keenable.ai) | Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP. | — | freemium |
+| [MartLLM](https://martllm.com) | Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents. | — | paid |
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project. | Apache-2.0 | open\_source |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io) | Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface. | Apache-2.0 | open\_source |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots. | Apache-2.0 | open\_source |

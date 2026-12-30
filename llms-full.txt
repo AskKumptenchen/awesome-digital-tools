@@ -1012,6 +1012,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: open_source; licence: GPL-2.0; open source: True; self-hosted: None; no signup: True; API: None; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
+## MartLLM
+- id: martllm
+- website: https://martllm.com
+- repository: none
+- categories: llm-infrastructure, ai-video, ai-image, mcp-servers
+- summary: Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents.
+- pricing: paid; licence: unknown; open source: False; self-hosted: False; no signup: False; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
+
 ## Matomo
 - id: matomo
 - website: https://matomo.org

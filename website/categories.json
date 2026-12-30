@@ -71,7 +71,7 @@
     "ai-agents"
    ],
    "description": "Image generation, editing and upscaling.",
-   "count": 4
+   "count": 5
   },
   {
    "id": "ai-video",
@@ -86,7 +86,7 @@
     "ai-agents"
    ],
    "description": "Video generation, editing and lip-sync.",
-   "count": 0
+   "count": 1
   },
   {
    "id": "ai-audio",
@@ -136,7 +136,7 @@
     "ai-agents"
    ],
    "description": "Serving, routing, caching and evaluating models.",
-   "count": 5
+   "count": 6
   },
   {
    "id": "rag-tools",
@@ -1149,7 +1149,7 @@
     "public-apis"
    ],
    "description": "Servers exposing tools and data to MCP clients.",
-   "count": 10
+   "count": 11
   },
   {
    "id": "agent-frameworks",
